@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STRIKE FORCE</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #101820;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+header {
+  background: #17232d;
+  padding: 22px;
+  text-align: center;
+  border-bottom: 3px solid #d6a52b;
+}
+h1 { letter-spacing: 5px; margin: 0; }
+main { max-width: 850px; margin: 35px auto; padding: 20px; }
+.panel {
+  background: #1c2a35;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+button {
+  background: #d6a52b;
+  color: #111;
+  border: 0;
+  border-radius: 6px;
+  padding: 13px 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+button:hover { background: #f0c44c; }
+#status { color: #b6d6bc; }
+</style>
+</head>
+<body>
+<header>
+  <h1>STRIKE FORCE</h1>
+  <p>REALISTYCZNA GRA FPS 3D</p>
+</header>
+<main>
+  <div class="panel">
+    <h2>MENU GŁÓWNE</h2>
+    <p>Witaj w STRIKE FORCE!</p>
+    <button onclick="startGame()">ROZPOCZNIJ GRĘ</button>
+    <p id="status">Oczekiwanie na rozpoczęcie...</p>
+  </div>
+  <div class="panel">
+    <h2>TRYBY GRY</h2>
+    <p>• Klasyczny 5 na 5</p>
+    <p>• Deathmatch</p>
+    <p>• Pojedynki 1 na 1</p>
+    <p>• Battle Royale</p>
+    <p>• Trening z botami</p>
+  </div>
+</main>
+<script>
+function startGame() {
+  document.getElementById("status").textContent =
+    "Witaj w STRIKE FORCE! Przygotowujemy arenę.";
+}
+</script>
+</body>
+</html>
